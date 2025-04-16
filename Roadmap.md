@@ -12,9 +12,18 @@
 - [ ] **Tutorials**
    - [x] Covid-19 CT Scan Segmentation
    - [x] Covid-19 CT Scan Classification 
-   - [ ] BraTS 3D Segmentation
+   - [ ] BraTS (Brain Tumor Segmentation) 3D Segmentation
    - [ ] BTCV Abdomen 3D Segmentation
-
+- [ ] **Models**
+   - [ ] [UNETR](https://arxiv.org/abs/2103.10504)
+   - [ ] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
+   - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
+   - [ ] 3D ImageNet
+      - [ ] DenseNet
+      - [ ] EfficientNet
+      - [ ] ConvNeXt
+      - [ ] SegResNet
+      - [ ] ResNet-V2
 
 # 2025.04.15
 - [x] **Callback**
