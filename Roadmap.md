@@ -5,7 +5,7 @@
 
 ## Device Compatibility
 - [x] Multi-GPU support.
-- [x] TPU-V3 support.
+- [ ] TPU-V3 support.
 
 # Currently 
 
