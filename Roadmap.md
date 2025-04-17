@@ -1,12 +1,3 @@
-## Backend Compatibility
-- [x] TensorFlow backend support.
-- [x] Torch backend support.
-- [x] Jax backend support.
-
-## Device Compatibility
-- [x] Multi-GPU support.
-- [ ] TPU-V3 support.
-
 # Currently 
 
 - [ ] **Tutorials**
@@ -18,12 +9,22 @@
    - [ ] [UNETR](https://arxiv.org/abs/2103.10504)
    - [ ] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
    - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
+   - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
    - [ ] 3D ImageNet
       - [ ] DenseNet
       - [ ] EfficientNet
       - [ ] ConvNeXt
       - [ ] SegResNet
       - [ ] ResNet-V2
+
+## Backend Compatibility
+- [x] TensorFlow backend support.
+- [x] Torch backend support.
+- [x] Jax backend support.
+
+## Device Compatibility
+- [x] Multi-GPU support.
+- [ ] TPU-V3 support.
 
 # 2025.04.15
 - [x] **Callback**
