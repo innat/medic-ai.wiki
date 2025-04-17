@@ -10,6 +10,7 @@
    - [ ] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
    - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
+   - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2)
    - [ ] 3D ImageNet
       - [ ] DenseNet
       - [ ] EfficientNet
