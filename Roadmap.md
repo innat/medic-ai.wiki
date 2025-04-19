@@ -18,6 +18,8 @@
       - [ ] ConvNeXt
       - [ ] SegResNet
       - [ ] ResNet-V2
+- [ ] **Utility**
+   - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
 
 ## Backend Compatibility
 - [x] TensorFlow backend support.
