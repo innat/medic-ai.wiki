@@ -21,6 +21,8 @@
 - [ ] **Utility**
    - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
    - [ ] [Gradient Checkpointing](https://keras.io/api/rematerialization/)
+   - [ ] Sliding Window Inference for ONNX runtime
+
 
 ## Backend Compatibility
 - [x] TensorFlow backend support.
