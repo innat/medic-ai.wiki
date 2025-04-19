@@ -20,6 +20,7 @@
       - [ ] ResNet-V2
 - [ ] **Utility**
    - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
+   - [ ] [Gradient Checkpointing](https://keras.io/api/rematerialization/)
 
 ## Backend Compatibility
 - [x] TensorFlow backend support.
