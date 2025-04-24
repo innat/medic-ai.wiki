@@ -5,7 +5,7 @@
    - [x] Covid-19 CT Scan Classification 
    - [ ] BraTS (Brain Tumor Segmentation) 3D Segmentation
    - [ ] BTCV Abdomen 3D Segmentation
-   - [ ] Spleen Segmentation 
+   - [x] Spleen Segmentation 
 - [ ] **Models**
    - [ ] [UNETR](https://arxiv.org/abs/2103.10504)
    - [ ] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
