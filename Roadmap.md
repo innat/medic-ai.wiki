@@ -3,7 +3,7 @@
 - [ ] **Tutorials**
    - [x] Covid-19 CT Scan Segmentation
    - [x] Covid-19 CT Scan Classification 
-   - [ ] BraTS (Brain Tumor Segmentation) 3D Segmentation
+   - [x] BraTS (Brain Tumor Segmentation) 3D Segmentation
    - [x] BTCV Abdomen 3D Segmentation
    - [x] Spleen Segmentation 
 - [ ] **Models**
