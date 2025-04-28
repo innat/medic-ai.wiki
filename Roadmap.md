@@ -36,6 +36,8 @@
 # 2025.04.15
 - [x] **Callback**
     - [x] `SlidingWindowInferenceCallback`
+- [x] **Inference**
+    - [x] `SlidingWindowInference`
 
 # 2025.03.20
 - [x] **Model**
