@@ -31,7 +31,7 @@
 
 ## Device Compatibility
 - [x] Multi-GPU support.
-- [ ] TPU-V3 support.
+- [x] TPU-V3 support.
 
 # 2025.04.15
 - [x] **Callback**
