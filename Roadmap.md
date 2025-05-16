@@ -1,6 +1,6 @@
 # Currently 
 
-- [ ] **Tutorials**
+- [x] **Tutorials**
    - [x] Covid-19 CT Scan Segmentation
    - [x] Covid-19 CT Scan Classification 
    - [x] BraTS (Brain Tumor Segmentation) 3D Segmentation
