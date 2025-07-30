@@ -13,7 +13,7 @@
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
    - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D)
    - [ ] 3D ImageNet (Classification + Segmentation-UNet)
-      - [ ] DenseNet
+      - [x] DenseNet
       - [ ] EfficientNet
       - [ ] ConvNeXt
       - [ ] SegResNet
