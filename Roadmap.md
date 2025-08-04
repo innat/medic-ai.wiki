@@ -8,6 +8,9 @@
    - [x] Spleen Segmentation 
 - [ ] **Models**
    - [ ] [UNETR](https://arxiv.org/abs/2103.10504)
+   - [ ] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
+   - [ ] [Primus](https://arxiv.org/html/2503.01835v1)
+   - [ ] [nnFormer](https://github.com/282857341/nnFormer)
    - [ ] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
    - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
