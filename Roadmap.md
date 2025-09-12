@@ -8,11 +8,17 @@
    - [x] Spleen Segmentation 
 - [ ] **Models**
    - [x] [UNETR](https://arxiv.org/abs/2103.10504)
+   - [ ] [UNETR++](https://github.com/Amshaker/unetr_plus_plus)
    - [x] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
+   - [ ] [CSPNet](https://arxiv.org/abs/1911.11929)
+   - [ ] [SwinUNet](https://github.com/innat/medic-ai/issues/14)
    - [ ] [Primus](https://arxiv.org/html/2503.01835v1) [Code](https://github.com/MIC-DKFZ/dynamic-network-architectures/blob/main/dynamic_network_architectures/architectures/primus.py)
    - [ ] [nnFormer](https://github.com/282857341/nnFormer)
    - [x] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
    - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
+   - [ ] [TransBTS](https://github.com/Rubics-Xuan/TransBTS)
+   - [ ] [TransFuse](https://arxiv.org/abs/2102.08005) [Code](https://github.com/Rayicer/TransFuse)
+   - [ ] [UTNet](https://github.com/yhygao/UTNet)
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
    - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D)
    - [ ] 3D ImageNet (Classification + Segmentation-UNet)
@@ -35,6 +41,14 @@
 ## Device Compatibility
 - [x] Multi-GPU support.
 - [x] TPU-V3 support.
+
+# 2025.09.12
+The following models are included. They all support 2D and 3D inputs.
+- [x] **SwinUNETR**
+- [x] **UNETR**
+- [x] **ViT**
+- [x] **TransUNet**
+- [x] **SegFormer**
 
 # 2025.04.15
 - [x] **Callback**
