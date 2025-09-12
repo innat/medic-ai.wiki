@@ -8,6 +8,7 @@
    - [x] Spleen Segmentation 
 - [ ] **Models**
    - [x] [UNETR](https://arxiv.org/abs/2103.10504)
+   - [ ] [nnUNet](https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Segmentation/nnUNet/README.md)
    - [ ] [UNETR++](https://github.com/Amshaker/unetr_plus_plus)
    - [x] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
    - [ ] [CSPNet](https://arxiv.org/abs/1911.11929)
