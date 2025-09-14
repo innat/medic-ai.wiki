@@ -11,6 +11,7 @@
    - [ ] [nnUNet](https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Segmentation/nnUNet/README.md) [DynUNet](github.com/Project-MONAI/tutorials/tree/main/modules/dynunet_pipeline)
    - [ ] [UNETR++](https://github.com/Amshaker/unetr_plus_plus)
    - [x] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
+   - [x] [Attention-UNet](https://arxiv.org/abs/1804.03999)
    - [ ] [CSPNet](https://arxiv.org/abs/1911.11929)
    - [ ] [SwinUNet](https://github.com/innat/medic-ai/issues/14)
    - [ ] [Primus](https://arxiv.org/html/2503.01835v1) [Code](https://github.com/MIC-DKFZ/dynamic-network-architectures/blob/main/dynamic_network_architectures/architectures/primus.py)
