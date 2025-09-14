@@ -46,7 +46,7 @@
 - [x] TPU-V3 support.
 
 # 2025.09.12
-The following models are included. They all support 2D and 3D inputs.
+The following models are included. They all support 2D and 3D inputs and tested on Multi-GPU as well as TPU-VM.
 - [x] **SwinUNETR**
 - [x] **UNETR**
 - [x] **ViT**
