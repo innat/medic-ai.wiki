@@ -26,10 +26,10 @@
    - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D)
    - [ ] 3D ImageNet (Classification + Segmentation-UNet)
       - [x] DenseNet
-      - [ ] EfficientNet
-      - [ ] ConvNeXt
+      - [ ] EfficientNet V1 and V2
+      - [ ] ConvNeXt V1 and V2
       - [ ] SegResNet
-      - [x] ResNet-V2
+      - [x] ResNet-V1 and V2
 - [ ] **Utility**
    - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
    - [ ] [Gradient Checkpointing](https://keras.io/api/rematerialization/)
