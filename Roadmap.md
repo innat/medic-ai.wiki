@@ -15,6 +15,7 @@
    - [ ] UNet++ ([XNet](https://arxiv.org/abs/1807.10165))
    - [ ] [CSPNet](https://arxiv.org/abs/1911.11929)
    - [ ] [SwinUNet](https://github.com/innat/medic-ai/issues/14)
+   - [ ] [Swin3D](https://github.com/microsoft/Swin3D)
    - [ ] [SwinMM](https://github.com/UCSC-VLAA/SwinMM/tree/master)
    - [ ] [Primus](https://arxiv.org/html/2503.01835v1) [Code](https://github.com/MIC-DKFZ/dynamic-network-architectures/blob/main/dynamic_network_architectures/architectures/primus.py)
    - [ ] [nnFormer](https://github.com/282857341/nnFormer)
