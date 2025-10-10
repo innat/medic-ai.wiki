@@ -31,7 +31,7 @@
       - [x] DenseNet
       - [x] EfficientNet V1 and V2
       - [ ] ConvNeXt V1 and V2
-      - [ ] SE-ResNeXt, SE-Net, Se-ResNet, ResNeXt
+      - [ ] SE-ResNeXt, SE-Net, SE-ResNet, ResNeXt
       - [x] ResNet-V1 and V2
 - [ ] **Utility**
    - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
