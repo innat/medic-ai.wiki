@@ -13,6 +13,7 @@
    - [x] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
    - [x] [Attention-UNet](https://arxiv.org/abs/1804.03999)
    - [ ] UNet++ ([XNet](https://arxiv.org/abs/1807.10165))
+   - [ ] [XNet](https://github.com/Yanfeng-Zhou/XNet)
    - [ ] [3DUX-Net](https://github.com/MASILab/3DUX-Net)
    - [ ] [CSPNet](https://arxiv.org/abs/1911.11929)
    - [ ] [SwinUNet](https://github.com/innat/medic-ai/issues/14)
