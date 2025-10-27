@@ -26,7 +26,7 @@
    - [ ] [TransBTS](https://github.com/Rubics-Xuan/TransBTS)
    - [ ] [TransFuse](https://arxiv.org/abs/2102.08005) [Code](https://github.com/Rayicer/TransFuse)
    - [ ] [UTNet](https://github.com/yhygao/UTNet)
-   - [ ] [UTNet V2](https://github.com/yhygao/CBIM-Medical-Image-Segmentation)
+   - [ ] [MedFormer (aka UTNet V2)](https://github.com/yhygao/CBIM-Medical-Image-Segmentation)
    - [ ] [Universal Medical Image Segmentation](https://github.com/yhygao/universal-medical-image-segmentation)
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
    - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D)
