@@ -28,12 +28,13 @@
    - [ ] [UTNet](https://github.com/yhygao/UTNet)
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
    - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D)
-   - [ ] 3D ImageNet (Classification + Segmentation-UNet)
+   - [x] 3D ImageNet (Classification + Segmentation-UNet)
       - [x] DenseNet
       - [x] EfficientNet V1 and V2
       - [x] ConvNeXt V1 and V2
       - [x] SE-ResNeXt, ~SE-Net~, SE-ResNet, ResNeXt
       - [x] ResNet-V1 and V2
+      - [x] Xception
 - [ ] **Utility**
    - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
    - [ ] [Gradient Checkpointing](https://keras.io/api/rematerialization/)
