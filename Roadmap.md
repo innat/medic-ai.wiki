@@ -32,7 +32,7 @@
       - [x] DenseNet
       - [x] EfficientNet V1 and V2
       - [x] ConvNeXt V1 and V2
-      - [ ] SE-ResNeXt, SE-Net, SE-ResNet, ResNeXt
+      - [x] SE-ResNeXt, ~SE-Net~, SE-ResNet, ResNeXt
       - [x] ResNet-V1 and V2
 - [ ] **Utility**
    - [ ] [MASI](https://arxiv.org/html/2409.11169v1)
@@ -48,6 +48,26 @@
 ## Device Compatibility
 - [x] Multi-GPU support.
 - [x] TPU-V3 support.
+
+# 2025.10.25
+The following models are included.
+- [x] **DeepLabV3Plus**
+- [x] **UNet++**
+- [x] **Swin Transformer V2**
+- [x] **SE-ResNet**
+- [x] **ResNeXt**
+- [x] **SE-ResNeXt**
+- [x] **ConvNeXt**
+- [x] **Xception**
+
+The following layers are included.
+- [x] **SeparableConv3D**
+- [x] **DepthwiseConv3D**
+- [x] **ResizingND**
+
+The following utilies are included.
+- [x] **ModelRegistry**
+- [x] **DescribeMixin**
 
 # 2025.09.12
 The following models are included. They all support 2D and 3D inputs and tested on Multi-GPU as well as TPU-VM.
