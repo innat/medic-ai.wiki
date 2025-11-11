@@ -5,7 +5,7 @@
    - [x] Covid-19 CT Scan Classification 
    - [x] BraTS (Brain Tumor Segmentation) 3D Segmentation
    - [x] BTCV Abdomen 3D Segmentation
-   - [x] Spleen Segmentation 
+   - [x] Spleen 3D Segmentation 
    - [x] ISIC-2017 2D Lesion Segmentation
    - [x] MedMNIST 2D Classification
 - [ ] **Models**
