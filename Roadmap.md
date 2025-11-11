@@ -6,7 +6,8 @@
    - [x] BraTS (Brain Tumor Segmentation) 3D Segmentation
    - [x] BTCV Abdomen 3D Segmentation
    - [x] Spleen Segmentation 
-   - [ ] ISIC-2017 2D Lesion Segmentation
+   - [x] ISIC-2017 2D Lesion Segmentation
+   - [x] MedMNIST 2D Classification
 - [ ] **Models**
    - [x] [UNETR](https://arxiv.org/abs/2103.10504)
    - [ ] [nnUNet](https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Segmentation/nnUNet/README.md) [DynUNet](github.com/Project-MONAI/tutorials/tree/main/modules/dynunet_pipeline)
