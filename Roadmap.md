@@ -30,7 +30,7 @@
    - [ ] [MedFormer (aka UTNet V2)](https://github.com/yhygao/CBIM-Medical-Image-Segmentation)
    - [ ] [Universal Medical Image Segmentation](https://github.com/yhygao/universal-medical-image-segmentation)
    - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
-   - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D)
+   - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D) | [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D)
    - [x] 3D ImageNet (Classification + Segmentation-UNet)
       - [x] DenseNet
       - [x] EfficientNet V1 and V2
