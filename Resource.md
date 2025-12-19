@@ -11,5 +11,6 @@
     - [Differentiable Topology-Preserved Distance](https://arxiv.org/abs/2209.08355)
     - [Distance Regression and Topological Self-correction for Airway Segmentation](https://link.springer.com/chapter/10.1007/978-981-99-8388-9_10#Abs1)
     - [cbDice](https://github.com/PengchengShi1220/cbDice) | [clDice](https://github.com/jocpae/clDice) | [Skeleton-Recall](https://github.com/MIC-DKFZ/Skeleton-Recall)
+    - [Boundary-loss](https://github.com/LIVIAETS/boundary-loss)
 
 - [med-py](https://github.com/loli/medpy/)
