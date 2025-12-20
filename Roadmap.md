@@ -11,7 +11,7 @@
 - [ ] **Models**
    - [x] [UNETR](https://arxiv.org/abs/2103.10504)
    - [ ] [nnUNet](https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Segmentation/nnUNet/README.md) [DynUNet](github.com/Project-MONAI/tutorials/tree/main/modules/dynunet_pipeline)
-   - [ ] [UNETR++](https://github.com/Amshaker/unetr_plus_plus)
+   - [x] [UNETR++](https://github.com/Amshaker/unetr_plus_plus)
    - [x] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
    - [x] [Attention-UNet](https://arxiv.org/abs/1804.03999)
    - [x] UNet++ ([XNet](https://arxiv.org/abs/1807.10165))
