@@ -17,6 +17,7 @@
    - [x] UNet++ ([XNet](https://arxiv.org/abs/1807.10165))
    - [ ] [XNet](https://github.com/Yanfeng-Zhou/XNet)
    - [ ] [3DUX-Net](https://github.com/MASILab/3DUX-Net)
+   - [ ] [DeformUX-Net](https://github.com/MASILab/deform-uxnet)
    - [ ] [CSPNet](https://arxiv.org/abs/1911.11929)
    - [ ] [SwinUNet](https://github.com/innat/medic-ai/issues/14)
    - [ ] [SwinMM](https://github.com/UCSC-VLAA/SwinMM/tree/master)
