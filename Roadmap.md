@@ -25,6 +25,7 @@
    - [ ] [nnFormer](https://github.com/282857341/nnFormer)
    - [ ] [mamba](https://github.com/state-spaces/mamba)
    - [ ] [U-Mamba](https://github.com/bowang-lab/U-Mamba)
+   - [ ] [MedNeXt](https://github.com/MIC-DKFZ/MedNeXt)
    - [x] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
    - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
    - [ ] [TransBTS](https://github.com/Rubics-Xuan/TransBTS)
