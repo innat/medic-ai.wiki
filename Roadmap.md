@@ -23,6 +23,8 @@
    - [ ] [SwinMM](https://github.com/UCSC-VLAA/SwinMM/tree/master)
    - [ ] [Primus](https://arxiv.org/html/2503.01835v1) [Code](https://github.com/MIC-DKFZ/dynamic-network-architectures/blob/main/dynamic_network_architectures/architectures/primus.py)
    - [ ] [nnFormer](https://github.com/282857341/nnFormer)
+   - [ ] [mamba](https://github.com/state-spaces/mamba)
+   - [ ] [U-Mamba](https://github.com/bowang-lab/U-Mamba)
    - [x] [3D-TransUnet](https://github.com/Beckschen/3D-TransUNet)
    - [ ] [MediCLIP](https://github.com/cnulab/MediCLIP)
    - [ ] [TransBTS](https://github.com/Rubics-Xuan/TransBTS)
