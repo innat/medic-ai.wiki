@@ -64,6 +64,13 @@
 - [x] Multi-GPU support.
 - [x] TPU-V3 support.
 
+# 2026.01.20
+The following features are added
+- [x] **RandCutOut** transformation
+- [x] **RandSpatialCrop** transformation with ignore label aware
+- [x] **clDice** loss for airway or centerline segmentation
+- [x] **UNETR++** models.
+
 # 2025.10.25
 The following models are included.
 - [x] **DeepLabV3Plus**
