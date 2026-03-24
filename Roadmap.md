@@ -8,9 +8,18 @@
    - [x] Spleen 3D Segmentation 
    - [x] ISIC-2017 2D Lesion Segmentation
    - [x] MedMNIST 2D Classification
+- [ ] **AutoML**
+   - [ ] [nnUNet](https://github.com/mic-dkfz/nnunet) [nnUNet-tf](https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Segmentation/nnUNet/README.md) [DynUNet](github.com/Project-MONAI/tutorials/tree/main/modules/dynunet_pipeline)
+- [ ] **VQA Models**
+   - [LLaVA-Med](https://github.com/microsoft/LLaVA-Med)
+   - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
+   - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D) | [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D)
+   - [meditron](https://github.com/epfLLM/meditron)
+   - [medAlpaca](https://github.com/kbressem/medAlpaca)
+   - [visual-med-alpaca](https://github.com/cambridgeltl/visual-med-alpaca)
+   - [MedRAX](https://github.com/bowang-lab/MedRAX)
 - [ ] **Models**
    - [x] [UNETR](https://arxiv.org/abs/2103.10504)
-   - [ ] [nnUNet](https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Segmentation/nnUNet/README.md) [DynUNet](github.com/Project-MONAI/tutorials/tree/main/modules/dynunet_pipeline)
    - [x] [UNETR++](https://github.com/Amshaker/unetr_plus_plus)
    - [x] [SegFormer3D](https://github.com/OSUPCVLab/SegFormer3D)
    - [x] [Attention-UNet](https://arxiv.org/abs/1804.03999)
@@ -33,8 +42,6 @@
    - [ ] [UTNet](https://github.com/yhygao/UTNet)
    - [ ] [MedFormer (aka UTNet V2)](https://github.com/yhygao/CBIM-Medical-Image-Segmentation)
    - [ ] [Universal Medical Image Segmentation](https://github.com/yhygao/universal-medical-image-segmentation)
-   - [ ] [VISTA](https://github.com/Project-MONAI/VISTA)
-   - [ ] [MedSAM](https://github.com/bowang-lab/MedSAM) | [MedSAM-V2](https://github.com/bowang-lab/MedSAM2) | [SAM-Med-3D](https://github.com/uni-medical/SAM-Med3D) | [SAM-Med2D](https://github.com/OpenGVLab/SAM-Med2D)
    - [x] 3D ImageNet (Classification + Segmentation-UNet)
       - [x] DenseNet
       - [x] EfficientNet V1 and V2
